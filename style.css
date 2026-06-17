@@ -1,0 +1,101 @@
+/* *{
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: Arial, sans-serif;
+    background-color: lightblue;
+    padding: 20px;
+    align-items: center;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+input{
+    padding: 15px;
+    width: 350px;
+    border-radius: 125px;
+    font-size: 16px;
+    outline: none;
+    border: 2px solid #000000;
+    border: none;
+}
+
+button{
+    padding: 10px 30px;
+    border-radius: 30px;
+    font-size: 16px;
+    cursor: pointer;
+    border: 2px solid #000000;
+    border: none;
+}
+
+button:hover{
+    color: midnightblue;
+    background-color: ghostwhite;
+} */
+
+body {
+    background-image: url("https://img.freepik.com/free-photo/sunset-with-palm-trees-lake_1048-2413.jpg?semt=ais_hybrid&w=740&q=80");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    font-family: Arial, sans-serif;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.container {
+    /* padding: 25px; */
+    border-radius: 10px;
+    width: 400px;
+    text-align: center;
+}
+
+.temp {
+    font-size: 30px;
+    font-weight: bold;
+    color: black;
+}
+
+.time_location {
+    margin: 10px 0;
+    font-size: 30px;
+}
+
+.condition {
+    margin-top: 10px;
+    font-size: 30px;
+}
+
+form {
+    display: flex;
+    gap: 5px;
+    margin-top: 15px;
+}
+
+.search_area {
+    flex: 1;
+    padding: 8px;
+    border: none;
+    border-radius: 5px;
+}
+
+.search_button {
+    padding: 8px 12px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    background: #ffa01a86;
+    font-weight: bold;
+}
+input{
+    background-color: rgba(0, 191, 255, 0.17);
+    border: none;
+}
